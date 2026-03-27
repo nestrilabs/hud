@@ -10,8 +10,8 @@
 mod example_prelude;
 
 use example_prelude::init_example;
-use gpui::colors::Colors;
-use gpui::{
+use hud::colors::Colors;
+use hud::{
     App, Application, Bounds, Context, Div, Hsla, Render, Rgba, Window, WindowBounds,
     WindowOptions, div, prelude::*, px, size,
 };
@@ -25,7 +25,7 @@ fn block(label: &'static str, color: Hsla, text_color: Rgba) -> Div {
         .justify_center()
         .bg(color)
         .border_1()
-        .border_color(gpui::white().opacity(0.3))
+        .border_color(hud::white().opacity(0.3))
         .rounded_md()
         .text_xs()
         .text_color(text_color)
@@ -53,9 +53,9 @@ fn flexbox_row_example(colors: &Colors) -> impl IntoElement {
                 .flex()
                 .flex_row()
                 .gap_2()
-                .child(block("A", gpui::red(), text).size_8())
-                .child(block("B", gpui::green(), text).size_8())
-                .child(block("C", gpui::blue(), text).size_8()),
+                .child(block("A", hud::red(), text).size_8())
+                .child(block("B", hud::green(), text).size_8())
+                .child(block("C", hud::blue(), text).size_8()),
         )
 }
 
@@ -79,9 +79,9 @@ fn flexbox_column_example(colors: &Colors) -> impl IntoElement {
                 .flex()
                 .flex_col()
                 .gap_2()
-                .child(block("A", gpui::red(), text).h_6())
-                .child(block("B", gpui::green(), text).h_6())
-                .child(block("C", gpui::blue(), text).h_6()),
+                .child(block("A", hud::red(), text).h_6())
+                .child(block("B", hud::green(), text).h_6())
+                .child(block("C", hud::blue(), text).h_6()),
         )
 }
 
@@ -112,8 +112,8 @@ fn flexbox_justify_example(colors: &Colors) -> impl IntoElement {
                         .p_1()
                         .bg(surface)
                         .rounded_sm()
-                        .child(block("Start", gpui::red(), text).px_2().py_1())
-                        .child(block("End", gpui::blue(), text).px_2().py_1()),
+                        .child(block("Start", hud::red(), text).px_2().py_1())
+                        .child(block("End", hud::blue(), text).px_2().py_1()),
                 )
                 .child(
                     div()
@@ -122,7 +122,7 @@ fn flexbox_justify_example(colors: &Colors) -> impl IntoElement {
                         .p_1()
                         .bg(surface)
                         .rounded_sm()
-                        .child(block("Center", gpui::green(), text).px_2().py_1()),
+                        .child(block("Center", hud::green(), text).px_2().py_1()),
                 )
                 .child(
                     div()
@@ -131,7 +131,7 @@ fn flexbox_justify_example(colors: &Colors) -> impl IntoElement {
                         .p_1()
                         .bg(surface)
                         .rounded_sm()
-                        .child(block("End", gpui::yellow(), text).px_2().py_1()),
+                        .child(block("End", hud::yellow(), text).px_2().py_1()),
                 ),
         )
 }
@@ -154,9 +154,9 @@ fn flexbox_grow_example(colors: &Colors) -> impl IntoElement {
             div()
                 .flex()
                 .gap_2()
-                .child(block("fixed", gpui::red(), text).flex_none().w_16().h_8())
-                .child(block("flex_1 (grows)", gpui::green(), text).flex_1().h_8())
-                .child(block("fixed", gpui::blue(), text).flex_none().w_16().h_8()),
+                .child(block("fixed", hud::red(), text).flex_none().w_16().h_8())
+                .child(block("flex_1 (grows)", hud::green(), text).flex_1().h_8())
+                .child(block("fixed", hud::blue(), text).flex_none().w_16().h_8()),
         )
 }
 
@@ -181,12 +181,12 @@ fn grid_basic_example(colors: &Colors) -> impl IntoElement {
                 .grid()
                 .grid_cols(3)
                 .gap_1()
-                .child(block("1", gpui::red(), text).h_8())
-                .child(block("2", gpui::green(), text).h_8())
-                .child(block("3", gpui::blue(), text).h_8())
-                .child(block("4", gpui::yellow(), text).h_8())
-                .child(block("5", gpui::red(), text).h_8())
-                .child(block("6", gpui::green(), text).h_8()),
+                .child(block("1", hud::red(), text).h_8())
+                .child(block("2", hud::green(), text).h_8())
+                .child(block("3", hud::blue(), text).h_8())
+                .child(block("4", hud::yellow(), text).h_8())
+                .child(block("5", hud::red(), text).h_8())
+                .child(block("6", hud::green(), text).h_8()),
         )
 }
 
@@ -211,18 +211,18 @@ fn grid_span_example(colors: &Colors) -> impl IntoElement {
                 .grid_rows(3)
                 .gap_1()
                 .child(
-                    block("Header (col_span_full)", gpui::red(), text)
+                    block("Header (col_span_full)", hud::red(), text)
                         .col_span_full()
                         .h_6(),
                 )
                 .child(
-                    block("Side", gpui::green(), text)
+                    block("Side", hud::green(), text)
                         .col_span(1)
                         .row_span(2)
                         .h_full(),
                 )
                 .child(
-                    block("Content (col_span 3)", gpui::blue(), text)
+                    block("Content (col_span 3)", hud::blue(), text)
                         .col_span(3)
                         .row_span(2)
                         .h_full(),
@@ -363,7 +363,7 @@ fn stack_pattern(colors: &Colors) -> impl IntoElement {
                         .top_2()
                         .left_2()
                         .size_10()
-                        .bg(gpui::red().opacity(0.7))
+                        .bg(hud::red().opacity(0.7))
                         .rounded_md(),
                 )
                 .child(
@@ -372,7 +372,7 @@ fn stack_pattern(colors: &Colors) -> impl IntoElement {
                         .top_4()
                         .left_4()
                         .size_10()
-                        .bg(gpui::green().opacity(0.7))
+                        .bg(hud::green().opacity(0.7))
                         .rounded_md(),
                 )
                 .child(
@@ -381,7 +381,7 @@ fn stack_pattern(colors: &Colors) -> impl IntoElement {
                         .top_6()
                         .left_6()
                         .size_10()
-                        .bg(gpui::blue().opacity(0.7))
+                        .bg(hud::blue().opacity(0.7))
                         .rounded_md(),
                 ),
         )
@@ -415,7 +415,7 @@ impl Render for LayoutExample {
                             .child(
                                 div()
                                     .text_xl()
-                                    .font_weight(gpui::FontWeight::BOLD)
+                                    .font_weight(hud::FontWeight::BOLD)
                                     .text_color(colors.text)
                                     .child("Layout Patterns"),
                             )
@@ -476,7 +476,7 @@ fn section(colors: &Colors, title: &'static str, content: impl IntoElement) -> i
         .child(
             div()
                 .text_sm()
-                .font_weight(gpui::FontWeight::SEMIBOLD)
+                .font_weight(hud::FontWeight::SEMIBOLD)
                 .text_color(colors.text)
                 .child(title),
         )

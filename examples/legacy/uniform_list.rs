@@ -1,4 +1,4 @@
-use gpui::{
+use hud::{
     App, Application, Bounds, Context, Window, WindowBounds, WindowOptions, div, prelude::*, px,
     rgb, size, uniform_list,
 };

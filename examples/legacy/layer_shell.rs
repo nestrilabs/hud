@@ -10,7 +10,7 @@ fn main() {
 mod example {
     use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
-    use gpui::{
+    use hud::{
         App, Application, Bounds, Context, FontWeight, Size, Window, WindowBackgroundAppearance,
         WindowBounds, WindowKind, WindowOptions, div, layer_shell::*, point, prelude::*, px, rems,
         rgba, white,

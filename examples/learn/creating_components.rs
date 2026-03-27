@@ -11,8 +11,8 @@
 mod example_prelude;
 
 use example_prelude::init_example;
-use gpui::colors::Colors;
-use gpui::{
+use hud::colors::Colors;
+use hud::{
     App, Application, Bounds, Context, Entity, IntoElement, Render, RenderOnce, Window,
     WindowBounds, WindowOptions, div, prelude::*, px, rgb, size,
 };
@@ -374,7 +374,7 @@ impl Render for CreatingComponentsExample {
                     .child(
                         div()
                             .text_2xl()
-                            .font_weight(gpui::FontWeight::BOLD)
+                            .font_weight(hud::FontWeight::BOLD)
                             .text_color(colors.text)
                             .child("Creating Components"),
                     )

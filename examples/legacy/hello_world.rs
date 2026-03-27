@@ -1,4 +1,4 @@
-use gpui::{
+use hud::{
     App, Application, Bounds, Context, SharedString, Window, WindowBounds, WindowOptions, div,
     prelude::*, px, rgb, size,
 };
@@ -30,57 +30,57 @@ impl Render for HelloWorld {
                     .child(
                         div()
                             .size_8()
-                            .bg(gpui::red())
+                            .bg(hud::red())
                             .border_1()
                             .border_dashed()
                             .rounded_md()
-                            .border_color(gpui::white()),
+                            .border_color(hud::white()),
                     )
                     .child(
                         div()
                             .size_8()
-                            .bg(gpui::green())
+                            .bg(hud::green())
                             .border_1()
                             .border_dashed()
                             .rounded_md()
-                            .border_color(gpui::white()),
+                            .border_color(hud::white()),
                     )
                     .child(
                         div()
                             .size_8()
-                            .bg(gpui::blue())
+                            .bg(hud::blue())
                             .border_1()
                             .border_dashed()
                             .rounded_md()
-                            .border_color(gpui::white()),
+                            .border_color(hud::white()),
                     )
                     .child(
                         div()
                             .size_8()
-                            .bg(gpui::yellow())
+                            .bg(hud::yellow())
                             .border_1()
                             .border_dashed()
                             .rounded_md()
-                            .border_color(gpui::white()),
+                            .border_color(hud::white()),
                     )
                     .child(
                         div()
                             .size_8()
-                            .bg(gpui::black())
+                            .bg(hud::black())
                             .border_1()
                             .border_dashed()
                             .rounded_md()
                             .rounded_md()
-                            .border_color(gpui::white()),
+                            .border_color(hud::white()),
                     )
                     .child(
                         div()
                             .size_8()
-                            .bg(gpui::white())
+                            .bg(hud::white())
                             .border_1()
                             .border_dashed()
                             .rounded_md()
-                            .border_color(gpui::black()),
+                            .border_color(hud::black()),
                     ),
             )
     }

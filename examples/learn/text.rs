@@ -13,7 +13,7 @@
 mod example_prelude;
 
 use example_prelude::init_example;
-use gpui::{
+use hud::{
     App, Application, Bounds, Context, FontStyle, FontWeight, Hsla, Render, StyledText,
     TextOverflow, Window, WindowBounds, WindowOptions, colors::Colors, current_platform, div,
     prelude::*, px, relative, rgb, size,

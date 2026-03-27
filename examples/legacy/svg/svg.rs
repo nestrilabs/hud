@@ -2,7 +2,7 @@ use std::fs;
 use std::path::PathBuf;
 
 use anyhow::Result;
-use gpui::{
+use hud::{
     App, Application, AssetSource, Bounds, Context, SharedString, Window, WindowBounds,
     WindowOptions, current_platform, div, prelude::*, px, rgb, size, svg,
 };
